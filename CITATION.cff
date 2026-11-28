@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Algo-Trading-Skills"
+type: software
+authors:
+  - name: "Himanshu Jangir"
+    email: himanshujangir16@gmail.com
+    alias: HimanshuJ16
+version: "3.0.0"
+date-released: "2026-09-04"
+url: "https://github.com/HimanshuJ16/Algo-Trading-Skills"
+license: Apache-2.0
+abstract: >-
+  An open-source library of structured algorithmic trading skills for AI coding
+  agents, in the agentskills.io format, covering broker integration, real-time
+  market data architecture, backtesting methodology, financial machine learning,
+  risk management, execution algorithms, regulatory compliance, and deployment
+  operations. Each skill ships a reference implementation and a unit test suite.
